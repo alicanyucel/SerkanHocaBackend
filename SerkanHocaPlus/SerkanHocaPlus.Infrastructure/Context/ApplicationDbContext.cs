@@ -24,4 +24,3 @@ namespace SerkanHocaPlus.Infrastructure.Context
         }
     }
 }
-//
