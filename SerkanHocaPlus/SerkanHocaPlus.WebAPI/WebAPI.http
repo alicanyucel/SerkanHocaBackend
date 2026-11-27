@@ -1,0 +1,6 @@
+@SerkanHocaPlus.WebAPI_HostAddress = http://localhost:5193
+
+GET {{SerkanHocaPlus.WebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

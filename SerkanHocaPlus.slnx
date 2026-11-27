@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="SerkanHocaPlus/SerkanHocaPlus.Application/SerkanHocaPlus.Application.csproj" />
+  <Project Path="SerkanHocaPlus/SerkanHocaPlus.Domain/SerkanHocaPlus.Domain.csproj" />
+  <Project Path="SerkanHocaPlus/SerkanHocaPlus.Infrastructure/SerkanHocaPlus.Infrastructure.csproj" />
+  <Project Path="SerkanHocaPlus/SerkanHocaPlus.WebAPI/SerkanHocaPlus.WebAPI.csproj" />
+</Solution>
